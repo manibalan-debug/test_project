@@ -1,29 +1,29 @@
-# Simple Frontend + Backend Starter
+# Frontend + Backend Starter
 
-A small full-stack starter using only Node.js built-ins—no dependencies required. The Node.js server serves the frontend and provides a couple of JSON API endpoints.
+This repository contains separate frontend and backend folders.
 
-## Requirements
+## Backend
 
-- Node.js 18 or newer
-
-## Run it
-
-```sh
+```bash
+cd backend
+npm install
 npm start
 ```
 
-Then open <http://localhost:3000> in your browser and click **Say hello**.
+The API runs at `http://localhost:3001`.
 
-For automatic server restarts while developing, run `npm run dev`.
+## Frontend
+
+Open `frontend/index.html` with a browser or serve the folder:
+
+```bash
+cd frontend
+python3 -m http.server 5500
+```
+
+Then open `http://localhost:5500`.
 
 ## API endpoints
 
-- `GET /api/hello` returns `{ "message": "Hello from the backend!" }`.
-- `GET /api/health` returns `{ "status": "ok" }`.
-
-## Project layout
-
-- `server.js` — backend HTTP server and static file handler.
-- `public/index.html` — frontend page.
-- `public/styles.css` — frontend styles.
-- `public/app.js` — browser code that calls the backend API.
+- `GET /api/hello` — returns a welcome message.
+- `GET /api/health` — reports backend health.
